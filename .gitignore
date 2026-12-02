@@ -1,0 +1,7 @@
+
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+data/ecommerce-transactions-raw.csv
+data/ecommerce_transactions_cleaned.csv
